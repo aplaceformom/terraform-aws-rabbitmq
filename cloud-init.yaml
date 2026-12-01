@@ -81,7 +81,7 @@ write_files:
           -v /root/data:/var/lib/rabbitmq \
           -v /root/conf/:/etc/rabbitmq \
           -v /root/bin:/tmp/bin \
-          rabbitmq:3-management
+          rabbitmq:3.13.7-management
 
 runcmd:
   - yum update -y
